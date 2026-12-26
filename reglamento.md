@@ -350,17 +350,21 @@ Documento oficial de normativas, formatos y sanciones.
 
 ## 17.- Uso de Wild Card
 
-* **17.1** Las Wild Card son un recurso que puede ser usado por los DT's y ADT's de los equipos para modificar la fecha de un encuentro sin necesidad de llegar a un acuerdo con el DT del equipo rival.
+* **17.1** Las Wild Card (wc) son un recurso que puede ser usado por los DT's y ADT's de los equipos para modificar la fecha de un encuentro sin necesidad de llegar a un acuerdo con el DT del equipo rival.
 
 * **17.2** Los equipos solo tendrán derecho a 3 Wild Card por temporada.
 
-* **17.3** Al momento de usar una Wild Card, los DT's y ADT's deberán indicar claramente el uso de la misma en el canal de Discord indicado. Al no ser claros, cabe la posibilidad de que los administradores encargados de las fechas no se den cuenta de su uso.
+* **17.3** Al momento de usar una Wild Card, los DT's y ADT's deberán indicar claramente el uso de la misma en el canal de Discord indicado (gms-chat-x11). Al no ser claros, cabe la posibilidad de que los administradores encargados de las fechas no se den cuenta de su uso.
+
+ * **17.3.1** Si el o los DT's no dan aviso sobre el uso de la wildcard, la fecha que acordaron posteriiormente, o un cambio de hora, puede darse la situación de que el árbitro cobre doble W.O.
+
+ * **17.3.2** Si ningún staff parece responder o darse cuenta de el mensaje en el canal, el los DT's podrán enviar al dm de cualquier admin y/o staff con la captura, reenvío del mensaje, o notificarle sobre la existencia de el mismo.
 
 * **17.4** El uso de las Wild Card será de máximo 3 horas antes de la fecha indicada; en caso de que quieran hacer uso con 3 horas o menos, no será tomada en cuenta la Wild Card independientemente de las circunstancias.
 
 * **17.5** Si no se negocia la nueva fecha entre los DT's después de tirar una WC, se reagendará el partido a decisión del staff.
 
-* **17.6** Si un equipo tira WC y el DT del equipo rival no negocia nada, el horario se pondrá a disposición del staff. Si el mismo equipo presenta inactividad aún después de eso, el equipo inactivo perderá automáticamente por W.O.
+ * **17.5.1** Si un equipo tira WC y el DT del equipo rival no negocia nada, el horario se pondrá a disposición del staff en acorde al anterior punto. Si el mismo equipo sigue sin presentarse, perderá automáticamente por W.O.
 
 * **17.7** En caso de una final de copa, no habrá necesidad de tirar WC; solamente se tendrá que notificar con 5 horas o más de antelación al otro DT que no podrán jugar la final en el horario establecido. Para todo esto, el staff tiene que estar enterado en todo momento de la intención de mover el horario. En caso de no recibir respuesta del otro equipo, el staff exigirá a los DT's negociar una nueva agenda en la que se pueda jugar la final.
 
