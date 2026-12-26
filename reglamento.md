@@ -356,9 +356,9 @@ Documento oficial de normativas, formatos y sanciones.
 
 * **17.3** Al momento de usar una Wild Card, los DT's y ADT's deberán indicar claramente el uso de la misma en el canal de Discord indicado (gms-chat-x11). Al no ser claros, cabe la posibilidad de que los administradores encargados de las fechas no se den cuenta de su uso.
 
- * **17.3.1** Si el o los DT's no dan aviso sobre el uso de la wildcard, la fecha que acordaron posteriiormente, o un cambio de hora, puede darse la situación de que el árbitro cobre doble W.O.
+  * **17.3.1** Si el o los DT's no dan aviso sobre el uso de la wildcard, la fecha que acordaron posteriiormente, o un cambio de hora, puede darse la situación de que el árbitro cobre doble W.O.
 
- * **17.3.2** Si ningún staff parece responder o darse cuenta de el mensaje en el canal, el los DT's podrán enviar al dm de cualquier admin y/o staff con la captura, reenvío del mensaje, o notificarle sobre la existencia de el mismo.
+  * **17.3.2** Si ningún staff parece responder o darse cuenta de el mensaje en el canal, el los DT's podrán enviar al dm de cualquier admin y/o staff con la captura, reenvío del mensaje, o notificarle sobre la existencia de el mismo.
 
 * **17.4** El uso de las Wild Card será de máximo 3 horas antes de la fecha indicada; en caso de que quieran hacer uso con 3 horas o menos, no será tomada en cuenta la Wild Card independientemente de las circunstancias.
 
